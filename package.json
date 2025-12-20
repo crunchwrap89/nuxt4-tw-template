@@ -10,29 +10,35 @@
     "typecheck": "nuxi typecheck",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "test": "vitest"
+    "test": "vitest",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@nuxt/content": "^3.9.0",
     "@nuxt/eslint": "^1.12.1",
     "@nuxt/image": "^2.0.0",
-    "@nuxt/content": "^3.9.0",
     "@nuxt/test-utils": "^3.21.0",
-    "better-sqlite3": "^12.5.0",
-    "@tailwindcss/vite": "^4.1.18",
     "@nuxtjs/sitemap": "^7.5.0",
+    "@tailwindcss/vite": "^4.1.18",
     "@types/rss": "^0.0.32",
-    "@vueuse/nuxt": "^14.1.0",
     "@vite-pwa/nuxt": "^1.1.0",
-    "happy-dom": "^20.0.11",
-    "playwright-core": "^1.57.0",
-    "rss": "^1.2.2",
-    "typescript": "^5.9.3",
-    "vitest": "^4.0.16",
-    "zod": "^4.2.1",
+    "@vueuse/nuxt": "^14.1.0",
+    "better-sqlite3": "^12.5.0",
     "eslint": "^9.39.2",
+    "happy-dom": "^20.0.11",
     "nuxt": "^4.2.2",
+    "rss": "^1.2.2",
     "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3",
     "vue": "^3.5.26",
-    "vue-router": "^4.6.4"
+    "vue-router": "^4.6.4",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@testing-library/vue": "^8.1.0",
+    "@vue/test-utils": "^2.4.6",
+    "jsdom": "^27.3.0",
+    "vitest": "^4.0.16"
   }
 }
