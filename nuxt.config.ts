@@ -1,43 +1,115 @@
-import tailwindcss from "@tailwindcss/vite";
+import tailwindcss from '@tailwindcss/vite';
 
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
-  devtools: { enabled: true },
-  ssr: true,
-  css: ['./app/assets/css/main.css'],
   modules: [
     '@nuxt/eslint',
     '@nuxt/image',
     '@vueuse/nuxt',
     '@nuxtjs/sitemap',
     '@vite-pwa/nuxt',
+    '@nuxt/test-utils/module',
     '@nuxt/test-utils'],
-  vite: {
-    plugins: [
-      tailwindcss(),
-    ],
+  ssr: true,
+  devtools: { enabled: true },
+  app: {
+    head: {
+      title: 'Template title',
+      meta: [
+        {
+          name: 'description',
+          content:
+              'Template description, please fill in with something relevant and with optimized amount of words for SEO.',
+        },
+        {
+          name: 'keywords',
+          content:
+              'add, 10-20, relevant, keywords, here, separated, by, commas',
+        },
+        { name: 'og:type', content: 'website' },
+        { name: 'og:url', content: 'https://template.com' },
+        {
+          name: 'og:title',
+          content: 'Template title',
+        },
+        {
+          name: 'og:image',
+          content: 'https://template.com/logo_fb1200x600.png',
+        },
+        {
+          name: 'og:description',
+          content:
+              'Template description, please fill in with something relevant and with optimized amount of words for SEO.',
+        },
+        {
+          name: 'og:site_name',
+          content: 'Template title',
+        },
+        { name: 'twitter:site', content: '@crunchwrap89' },
+        {
+          name: 'twitter:title',
+          content: 'Template title',
+        },
+        {
+          name: 'twitter:description',
+          content:
+              'Template description, please fill in with something relevant and with optimized amount of words for SEO.',
+        },
+        {
+          name: 'twitter:image:src',
+          content: 'https://template.com/logo_twitter600x330.png',
+        },
+        {
+          name: 'twitter:card',
+          content: 'summary_large_image',
+        },
+        {
+          name: 'apple-mobile-web-app-title',
+          content: 'template.com',
+        },
+        {
+          name: 'forem:name',
+          content: 'Template title',
+        },
+        {
+          name: 'forem:logo',
+          content: 'https://template.com/android-chrome-512x512.png',
+        },
+        { name: 'forem:domain', content: 'template.com' },
+        {
+          name: 'application-name',
+          content: 'template.com',
+        },
+      ],
+      link: [
+        {
+          rel: 'alternate',
+          type: 'application/rss+xml',
+          href: `https://template.com/rss.xml`,
+        },
+      ],
+    },
   },
+  css: ['./app/assets/css/main.css'],
+  site: { url: 'https://template.com' },
   routeRules: {
     '/something/**': { ssr: false },
   },
-  site: { url: 'https://template.com' },
+  compatibilityDate: '2025-07-15',
   nitro: {
     prerender: {
       routes: ['/sitemap.xml', '/rss.xml'],
     },
     compressPublicAssets: true,
   },
+  vite: {
+    plugins: [
+      tailwindcss(),
+    ],
+  },
   eslint: {
     config: {
       stylistic: true,
     },
-  },
-  sitemap: {
-    discoverImages: true,
-    sources: [
-      '/api/__sitemap__/urls',
-    ],
-    exclude: [],
   },
   pwa: {
     registerType: 'prompt',
@@ -133,82 +205,11 @@ export default defineNuxtConfig({
       ],
     },
   },
-  app: {
-    head: {
-      title: 'Template title',
-      meta: [
-        {
-          name: 'description',
-          content:
-              'Template description, please fill in with something relevant and with optimized amount of words for SEO.',
-        },
-        {
-          name: 'keywords',
-          content:
-              'add, 10-20, relevant, keywords, here, separated, by, commas',
-        },
-        { name: 'og:type', content: 'website' },
-        { name: 'og:url', content: 'https://template.com' },
-        {
-          name: 'og:title',
-          content: 'Template title',
-        },
-        {
-          name: 'og:image',
-          content: 'https://template.com/logo_fb1200x600.png',
-        },
-        {
-          name: 'og:description',
-          content:
-              'Template description, please fill in with something relevant and with optimized amount of words for SEO.',
-        },
-        {
-          name: 'og:site_name',
-          content: 'Template title',
-        },
-        { name: 'twitter:site', content: '@crunchwrap89' },
-        {
-          name: 'twitter:title',
-          content: 'Template title',
-        },
-        {
-          name: 'twitter:description',
-          content:
-              'Template description, please fill in with something relevant and with optimized amount of words for SEO.',
-        },
-        {
-          name: 'twitter:image:src',
-          content: 'https://template.com/logo_twitter600x330.png',
-        },
-        {
-          name: 'twitter:card',
-          content: 'summary_large_image',
-        },
-        {
-          name: 'apple-mobile-web-app-title',
-          content: 'template.com',
-        },
-        {
-          name: 'forem:name',
-          content: 'Template title',
-        },
-        {
-          name: 'forem:logo',
-          content: 'https://template.com/android-chrome-512x512.png',
-        },
-        { name: 'forem:domain', content: 'template.com' },
-        {
-          name: 'application-name',
-          content: 'template.com',
-        },
-      ],
-      link: [
-        {
-          rel: 'alternate',
-          type: 'application/rss+xml',
-          href: `https://template.com/rss.xml`,
-        },
-      ],
-    },
+  sitemap: {
+    discoverImages: true,
+    sources: [
+      '/api/__sitemap__/urls',
+    ],
+    exclude: [],
   },
-})
+});
