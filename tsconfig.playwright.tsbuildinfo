@@ -1,1 +1,0 @@
-{"root":["./playwright.config.ts","./test/e2e/home.spec.ts","./test/e2e/navigation.spec.ts","./test/e2e/seo.spec.ts"],"version":"5.9.3"}
