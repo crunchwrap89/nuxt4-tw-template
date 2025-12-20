@@ -5,6 +5,7 @@ export default defineNuxtConfig({
     '@nuxt/eslint',
     '@nuxt/image',
     '@vueuse/nuxt',
+    '@nuxt/content',
     '@nuxtjs/sitemap',
     '@vite-pwa/nuxt',
     '@nuxt/test-utils/module',
