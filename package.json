@@ -1,0 +1,38 @@
+{
+  "name": "nuxt4-tw-template",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "yarn": "yarn",
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "nuxi typecheck",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@nuxt/eslint": "^1.12.1",
+    "@nuxt/image": "^2.0.0",
+    "@nuxt/content": "^3.9.0",
+    "@nuxt/test-utils": "^3.21.0",
+    "better-sqlite3": "^12.5.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@nuxtjs/sitemap": "^7.5.0",
+    "@types/rss": "^0.0.32",
+    "@vueuse/nuxt": "^14.1.0",
+    "@vite-pwa/nuxt": "^1.1.0",
+    "happy-dom": "^20.0.11",
+    "playwright-core": "^1.57.0",
+    "rss": "^1.2.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16",
+    "zod": "^4.2.1",
+    "eslint": "^9.39.2",
+    "nuxt": "^4.2.2",
+    "tailwindcss": "^4.1.18",
+    "vue": "^3.5.26",
+    "vue-router": "^4.6.4"
+  }
+}
