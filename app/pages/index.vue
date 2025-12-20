@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  <NuxtLayout name="default">
+  <div>
     Hello World!
-  </NuxtLayout>
+  </div>
 </template>

@@ -8,6 +8,6 @@ test.describe('Home page smoke tests', () => {
 
   test('default layout classes applied', async ({ page, goto }) => {
     await goto('/', { waitUntil: 'hydration' });
-    await expect(page.locator('main .relative.w-full')).toBeVisible();
+    await expect(page.locator('main.relative.w-full')).toBeVisible();
   });
 });

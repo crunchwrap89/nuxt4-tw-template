@@ -7,10 +7,10 @@ useHead({
 </script>
 
 <template>
-  <div
+  <main
     class="relative w-full"
   >
     <!--    <TheNavBar /> -->
     <slot />
-  </div>
+  </main>
 </template>
