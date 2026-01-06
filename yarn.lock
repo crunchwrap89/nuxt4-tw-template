@@ -2137,10 +2137,10 @@
     unwasm "^0.5.0"
     vfile "^6.0.3"
 
-"@nuxtjs/sitemap@^7.5.0":
-  version "7.5.0"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/sitemap/-/sitemap-7.5.0.tgz#191093b3aa7aca6e15618902e69a5d7844fe0852"
-  integrity sha512-hcA2Dy/PGX7k6I8bQXEYM0NS1hTiaiV6wYDEyhku2xdrdzPZk4gNCN8Ry/Iaz9xgC7Fug1ZS2RDAHdrpe3TNWw==
+"@nuxtjs/sitemap@^7.5.1":
+  version "7.5.1"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/sitemap/-/sitemap-7.5.1.tgz#d5f7446a065b4d1d5d678ac911251442593a7f35"
+  integrity sha512-CgmQWXJKrkExGKxtnsfGgsl84w8dVjTFuYKaNrsz5bX9A4vcUTuIZ5ONY18LUPv48pQ0dNbC3MEvMdRDbx6Etw==
   dependencies:
     "@nuxt/devtools-kit" "^3.1.1"
     "@nuxt/kit" "^4.2.2"
