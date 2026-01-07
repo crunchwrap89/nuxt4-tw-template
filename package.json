@@ -36,7 +36,7 @@
     "zod": "^4.2.1"
   },
   "devDependencies": {
-    "jsdom": "^27.3.0",
+    "jsdom": "^27.4.0",
     "vitest": "^4.0.16"
   }
 }
